@@ -1,63 +1,30 @@
-// Theme toggle
-(function () {
-    var btn = document.querySelector('.theme-toggle');
-    if (btn) {
-        btn.addEventListener('click', function () {
-            var current = document.documentElement.getAttribute('data-theme');
-            var next;
-            if (current === 'dark') {
-                next = 'light';
-            } else if (current === 'light') {
-                next = 'dark';
-            } else {
-                next = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'light' : 'dark';
+(() => {
+    const root = document.documentElement;
+    const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
+
+    try {
+        const theme = localStorage.getItem('theme');
+        if (theme === 'light' || theme === 'dark') root.dataset.theme = theme;
+    } catch {
+        // The browser may disable storage.
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const button = document.getElementById('theme-toggle');
+        const dark = () => root.dataset.theme ? root.dataset.theme === 'dark' : systemTheme.matches;
+        const updateLabel = () => { button.textContent = dark() ? 'Light mode' : 'Dark mode'; };
+
+        updateLabel();
+        button.hidden = false;
+        systemTheme.addEventListener('change', updateLabel);
+        button.addEventListener('click', () => {
+            root.dataset.theme = dark() ? 'light' : 'dark';
+            updateLabel();
+            try {
+                localStorage.setItem('theme', root.dataset.theme);
+            } catch {
+                // Keep the selection for this page when storage is unavailable.
             }
-            document.documentElement.setAttribute('data-theme', next);
-            localStorage.setItem('theme', next);
         });
-    }
-})();
-
-
-// Scroll animations with IntersectionObserver
-(function () {
-    var selectors = [
-        'section h2',
-        '.project-card',
-        '.experience-item',
-        '.press-item',
-        '.talk-item',
-        '.about-content',
-        '.contact-cards',
-        '.contact-intro',
-        '.contact-location'
-    ];
-
-    var elements = document.querySelectorAll(selectors.join(','));
-
-    elements.forEach(function (el) {
-        el.classList.add('fade-in-up');
     });
-
-    if ('IntersectionObserver' in window) {
-        var observer = new IntersectionObserver(function (entries) {
-            entries.forEach(function (entry) {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, {
-            threshold: 0,
-            rootMargin: '0px 0px 50px 0px'
-        });
-
-        elements.forEach(function (el) {
-            observer.observe(el);
-        });
-    } else {
-        elements.forEach(function (el) {
-            el.classList.add('visible');
-        });
-    }
 })();

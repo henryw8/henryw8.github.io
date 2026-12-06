@@ -11,4 +11,3 @@ I'm a PhD candidate at MIT working at the intersection of sports technology, dat
 
 - **Email:** hwang21@mit.edu
 - **LinkedIn:** [linkedin.com/in/hwang21](https://linkedin.com/in/hwang21/)
-- **CV:** [View PDF](assets/documents/Henry_Wang_CV.pdf)

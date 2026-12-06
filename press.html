@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Press & Media - Henry H. Wang">
     <title>Press | Henry H. Wang</title>
-    <meta name="view-transition" content="same-origin">
     <meta property="og:title" content="Press | Henry H. Wang">
     <meta property="og:description" content="Press and media coverage of Henry Wang's sports analytics research.">
     <meta property="og:image" content="https://henryhw.com/assets/images/headshot.jpeg">
@@ -16,107 +15,59 @@
     <meta name="twitter:description" content="Press and media coverage of Henry Wang's sports analytics research.">
     <meta name="twitter:image" content="https://henryhw.com/assets/images/headshot.jpeg">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
-    <script>var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);</script>
+    <script src="assets/js/main.js"></script>
 </head>
 <body>
     <header>
-        <nav>
-            <div class="logo"><a href="index.html">Henry H. Wang</a></div>
-            <ul class="nav-links">
-                <li><a href="work.html">Work</a></li>
-                <li><a href="press.html" class="active">Press</a></li>
-                <li><a href="experience.html">Experience</a></li>
-                <li><a href="blogs.html">Blog</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <button class="theme-toggle" aria-label="Toggle theme">
-                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-            </button>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">About</a>
+            <a href="work.html">Research</a>
+            <a href="experience.html">Experience</a>
+            <a href="press.html" aria-current="page">Press</a>
+            <a href="blogs.html">Blog</a>
+            <a href="contact.html">Contact</a>
         </nav>
     </header>
 
     <main>
         <section id="press">
-            <div class="container">
-                <h2>Press & Media</h2>
-                <div class="press-grid">
-                    <div class="press-item">
-                        <h3>Heads in the Game</h3>
-                        <p class="press-source">by Emiko Pope · MIT Technology Review · June 23, 2026</p>
-                        <p class="press-description">A look inside the MIT Sports Lab and our work with FIFA Innovation on automatic event detection and semi-automated offside technology used at the 2022 World Cup.</p>
-                        <a href="https://www.technologyreview.com/2026/06/23/1138214/heads-in-the-game/" target="_blank" class="press-link">Read Article →</a>
-                    </div>
+            <h1>Press</h1>
+            <article>
+                <h2 class="entry-title"><a href="https://news.mit.edu/2026/bringing-data-to-every-sideline-henry-wang-0709">Bringing the data to every sideline</a></h2>
+                <p class="meta">by Gitana Savage · MIT News · July 9, 2026</p>
+                <p>An MIT News profile of my time at MIT and my research in sports analytics.</p>
+            </article>
 
-                    <div class="press-item">
-                        <h3>How, Why, and Whether to Automate More Officiating in Sports</h3>
-                        <p class="press-source">by Joe Lemire · Sports Business Journal · September 15, 2025</p>
-                        <p class="press-description">My last-touch detection research was mentioned in an industry analysis of officiating technology and its trade-offs in professional sports.</p>
-                        <a href="https://www.sportsbusinessjournal.com/Articles/2025/09/15/how-why-and-whether-to-automate-more-officiating-in-sports-and-what-are-the-trade-offs/" target="_blank" class="press-link">Read Article →</a>
-                    </div>
+            <article>
+                <h2 class="entry-title"><a href="https://www.technologyreview.com/2026/06/23/1138214/heads-in-the-game/">Heads in the Game</a></h2>
+                <p class="meta">by Emiko Pope · MIT Technology Review · June 23, 2026</p>
+                <p>A look inside the MIT Sports Lab and our work with FIFA Innovation on automatic event detection and semi-automated offside technology used at the 2022 World Cup.</p>
+            </article>
 
-                    <div class="press-item">
-                        <h3>Make Me Commissioner</h3>
-                        <p class="press-source">Book by Jane Leavy · Grand Central Publishing · September 9, 2025</p>
-                        <p class="press-description">I'm in Jane's book! I was featured as a creator of the "Beat-the-Bot" game, where we created a sabermetrics-based game for young fans to play at Orleans Firebirds games in the Cape Cod Baseball League. </p>
-                        <a href="https://janeleavy.com/commissioner/road-trip/" target="_blank" class="press-link">See more →</a>
-                    </div>
+            <article>
+                <h2 class="entry-title"><a href="https://www.sportsbusinessjournal.com/Articles/2025/09/15/how-why-and-whether-to-automate-more-officiating-in-sports-and-what-are-the-trade-offs/">How, Why, and Whether to Automate More Officiating in Sports</a></h2>
+                <p class="meta">by Joe Lemire · Sports Business Journal · September 15, 2025</p>
+                <p>My last-touch detection research was mentioned in an industry analysis of officiating technology and its trade-offs in professional sports.</p>
+            </article>
 
-                    <div class="press-item">
-                        <h3>MIT News: Basketball Analytics Investment Linked to NBA Wins</h3>
-                        <p class="press-source">by Jennifer Chu · MIT News · March 25, 2025</p>
-                        <p class="press-description">Featured coverage of my research suggesting that NBA teams that invest in higher analytics headcounts win more games. We use a two-way fixed effects approach and add additional controls for variables like roster salary, player & coach experience, and team chemistry.</p>
-                        <a href="https://news.mit.edu/2025/basketball-analytics-investment-nba-wins-and-other-successes-0325" target="_blank" class="press-link">Read Article →</a>
-                    </div>
-                </div>
-            </div>
+            <article>
+                <h2 class="entry-title"><a href="https://janeleavy.com/commissioner/road-trip/">Make Me Commissioner</a></h2>
+                <p class="meta">Book by Jane Leavy · Grand Central Publishing · September 9, 2025</p>
+                <p>I'm in Jane's book! I was featured as one of the creators of "Beat-the-Bot," a sabermetrics-based game for fans attending Orleans Firebirds games in the Cape Cod Baseball League. We showed how sabermetrics could enhance the in-game fan experience and energize young fans, who really wanted to beat the bot.</p>
+            </article>
+
+            <article>
+                <h2 class="entry-title"><a href="https://news.mit.edu/2025/basketball-analytics-investment-nba-wins-and-other-successes-0325">MIT News: Basketball Analytics Investment Linked to NBA Wins</a></h2>
+                <p class="meta">by Jennifer Chu · MIT News · March 25, 2025</p>
+                <p>Featured coverage of my research suggesting that NBA teams that invest in higher analytics headcounts are predicted to win more games. We use a two-way fixed effects approach and add additional controls for variables like roster salary, player &amp; coach experience, and team chemistry.</p>
+            </article>
         </section>
     </main>
 
     <footer>
-        <div class="footer-content">
-            <p class="footer-copyright">&copy; 2026 Henry H. Wang</p>
-            <div class="footer-links">
-                <a href="mailto:hwang21@mit.edu" aria-label="Email">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-                </a>
-                <a href="https://linkedin.com/in/hwang21/" target="_blank" aria-label="LinkedIn">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-                </a>
-                <a href="https://scholar.google.com/citations?user=8h_nPZUAAAAJ&hl=en&oi=ao" target="_blank" aria-label="Google Scholar">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 9l10 7 10-7-10-7z"/><path d="M2 17l10 7 10-7"/><path d="M2 12l10 7 10-7"/></svg>
-                </a>
-            </div>
-        </div>
+        <span>&copy; 2026 Henry H. Wang</span>
+        <button type="button" id="theme-toggle" hidden>Dark mode</button>
     </footer>
-
-    <nav class="bottom-tab-bar" aria-label="Mobile navigation">
-        <a href="work.html" class="tab-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-            <span>Work</span>
-        </a>
-        <a href="press.html" class="tab-item active">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><line x1="10" y1="6" x2="18" y2="6"/><line x1="10" y1="10" x2="18" y2="10"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
-            <span>Press</span>
-        </a>
-        <a href="experience.html" class="tab-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-            <span>Experience</span>
-        </a>
-        <a href="blogs.html" class="tab-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-            <span>Blog</span>
-        </a>
-        <a href="contact.html" class="tab-item">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            <span>Contact</span>
-        </a>
-    </nav>
-
-    <script src="assets/js/main.js"></script>
 </body>
 </html>
